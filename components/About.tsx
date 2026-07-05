@@ -8,7 +8,7 @@ export default function About(){
         </h2>
       </div>
       <div className='card p-8 md:p-10 text-base md:text-lg leading-8 muted'>
-        I’m currently pursuing a Master’s in Business Management focused on Data Analytics & AI in Berlin. Before that, I studied Mechanical Engineering and worked across internships in railways, manufacturing, aerospace, and data science. More recently, I supported finance and operations workflows in a family-run business—covering supplier records, invoice-style tracking, revenue and cost monitoring, and Excel-based reporting. I’m most interested in roles where analytics, internal tooling, automation, and structured business systems can create real operational leverage.
+        I’m Afzal Shaik, a Master’s student in Business Management focused on Data Analytics & AI at Steinbeis University in Berlin. My background combines mechanical engineering, internships across manufacturing and rail operations, and hands-on experience supporting finance and operations workflows in a family-run manufacturing business. I’m especially interested in work that sits between business and execution — dashboards, reporting systems, workflow automation, and practical AI-assisted tools that make operations clearer and more efficient.
       </div>
     </div>
   </section>

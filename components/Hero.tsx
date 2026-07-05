@@ -11,7 +11,7 @@ export default function Hero(){
           Business Management (Data Analytics & AI) student building AI automation, dashboards, and structured business systems.
         </p>
         <p className='mt-5 max-w-2xl text-base md:text-lg leading-8 muted'>
-          My background combines mechanical engineering, finance and operations support in a manufacturing business, internships in rail and aerospace environments, and hands-on work with reporting, dashboards, and AI-assisted workflow design.
+          I work at the intersection of operations, analytics, and execution — turning reporting, planning, and repetitive workflows into clearer systems through dashboards, structured tracking, and automation thinking.
         </p>
         <div className='mt-8 flex flex-wrap gap-3'>
           <a href='mailto:afzalshaik3936@gmail.com' className='rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-950'>Get in touch</a>
